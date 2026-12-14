@@ -1,0 +1,233 @@
+body{
+    background-color: rgb(210, 209, 208);
+}
+
+ .section1{
+    background-color: rgb(14, 68, 115);
+    padding: 20px;
+    border-radius: 20px;
+    margin: 0 50px 0 50px;
+    text-align: center;
+    font-weight: 3px;
+    color: #ffffff;
+}
+.section1 .section-top{
+    text-align: center;
+    
+}
+.section1 .section-top h4{
+    color: rgb(85, 140, 243);
+}
+.section1 .section-buttom .nav{
+   
+    text-align: center;
+    margin-left: 300px;
+    color: #ffffff;
+    
+}
+ .section1 .section-buttom .nav .eelment{
+    float: left;
+    padding: 10px 20px;
+    margin: 20px;
+    list-style: none;
+    border: 1px solid;
+    border-radius: 20px;
+    border-color: aliceblue;
+    background-color:rgb(25, 84, 143) ;
+    
+} 
+.section1 .section-buttom .nav  li a{
+    color: #ffffff;
+    text-decoration: none;
+}
+.section1 .section-buttom .nav .clear{
+    clear: both;
+}
+ 
+.section2{
+    background-color: aliceblue;
+     padding: 20px;
+      margin: 30px 50px 0 50px;
+      border-radius: 20px;
+      
+    
+}
+.section2 h1{
+    color: rgb(14, 68, 115);
+    margin-top: 0px;
+    font-weight: 3px;
+}
+.photo{
+    border-radius: 50%;
+    float: left;
+
+}
+.photo img{
+    border-radius:50% ;
+    width: 100px;
+    height: 100px;
+    margin: 0px 20px;
+    
+    
+}
+.section2 .left span{
+    color: dodgerblue;
+}
+button{
+    background-color: rgb(14, 68, 115);
+    border-radius: 10px;
+    padding: 10px;
+    color: #ffffff;
+}
+.section3{
+    background-color: aliceblue;
+     padding: 20px;
+      margin: 30px 50px 0 50px;
+      border-radius: 20px;  
+      
+}
+.section3 h1{
+     color: rgb(2, 87, 173);
+    margin-top: 0px;
+    font-weight: 3px;
+}
+.section3 .box1{
+     width: 20%;
+    text-align: center;
+    background-color: #ffffff;
+    float: left;
+    margin: 20px 10px;
+    border-radius: 15px;
+    padding: 10px;
+    
+    
+}
+.section3 .box2{
+     width: 20%;
+    text-align: center;
+    background-color: #ffffff;
+    float: left;
+    margin: 20px 10px;
+    border-radius: 15px;
+    padding: 10px;
+}
+.section3 .box3{
+    width: 20%;
+    text-align: center;
+    background-color: #ffffff;
+    float: left;
+    margin: 20px 10px;
+    border-radius: 15px;
+    padding: 10px;
+    
+}
+.section3 .box4{
+    width: 20%;
+    text-align: center;
+    background-color: #ffffff;
+    float: left;
+    margin: 20px 10px;
+    border-radius: 15px;
+    padding: 10px;
+    
+}
+.clear{
+    clear: both;
+}
+.section4{
+    background-color: aliceblue;
+     padding: 20px;
+      margin: 30px 50px 0 50px;
+      border-radius: 20px;  
+      
+}
+.section4 h1{
+     color: rgb(2, 87, 173);
+    margin-top: 0px;
+    font-weight: 3px;
+}
+.section4 h2{
+   padding-top: 15px;
+}
+.section4 h3{
+    color:rgb(8, 91, 174) ;
+}
+.imgg-left{
+    border-radius: 50%;
+    float: left;
+
+}
+.imgg-left img{
+    border-radius:20px ;
+    width: 100px;
+    height: 108px;
+    margin: 0px 20px;
+    
+}
+.p-rghit {
+    text-align: left;
+    
+    
+}
+.box-top{
+    background-color: #ffffff;
+    border-width: 0 0 0 4px;
+    border-color: #ffffff #ffffff #ffffff rgb(40, 106, 172) ;
+    border-style: solid;
+    border-radius: 15px;
+     
+
+}
+.box-top p{
+    margin-left: 20px;
+    padding-bottom:20px ;
+}
+.box-left{
+     background-color: #ffffff;
+    border-width: 0 0 0 4px;
+    border-color: #ffffff #ffffff #ffffff rgb(29, 103, 177) ;
+    border-style: solid;
+    border-radius: 15px;
+    
+    margin: 20px 0;
+    
+}
+.box-left p{
+    margin-left: 20px;
+    padding-bottom:20px ;
+}
+.section5{
+    background-color: rgb(14, 68, 115);
+     padding: 20px;
+      margin: 30px 50px 0 50px;
+      border-radius: 20px;  
+      color: #ffffff;
+      
+}
+.section5 button{
+    background-color: transparent;
+    border-radius: 10px;
+    border-color: #ffffff;
+    padding: 10px 20px;
+    color: #ffffff;
+    margin: 5px;
+}
+  
+
+.section5 hr{
+    color: #ffffff;
+    
+    
+}
+.section6{
+    background-color: rgb(4, 41, 73);
+     padding: 20px;
+      margin: 30px 50px 0 50px;
+      border-radius: 20px;  
+      color: #ffffff;
+      text-align: center;
+}
+
+.section6 span{
+   color: deepskyblue;
+}
